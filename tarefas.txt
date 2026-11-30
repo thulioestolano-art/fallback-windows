@@ -1,0 +1,4 @@
+Conferir a instalação do Python
+
+- Testar o provedor indisponível
+  Revisar a saída no Windows
